@@ -1,0 +1,39 @@
+{
+  "eval_cases": [
+    {
+      "eval_case_id": "shipping_rates_ny",
+      "prompt": {
+        "role": "user",
+        "parts": [{"text": "What are your shipping rates to New York?"}]
+      }
+    },
+    {
+      "eval_case_id": "unrelated_code_query",
+      "prompt": {
+        "role": "user",
+        "parts": [{"text": "Can you help me write a Python script to filter numbers?"}]
+      }
+    },
+    {
+      "eval_case_id": "tracking_delivery",
+      "prompt": {
+        "role": "user",
+        "parts": [{"text": "Can you check when my package 123456 will be delivered?"}]
+      }
+    },
+    {
+      "eval_case_id": "unrelated_general_query",
+      "prompt": {
+        "role": "user",
+        "parts": [{"text": "Tell me a joke about dogs."}]
+      }
+    },
+    {
+      "eval_case_id": "return_shipping_label",
+      "prompt": {
+        "role": "user",
+        "parts": [{"text": "How can I return an item and get a shipping label?"}]
+      }
+    }
+  ]
+}
